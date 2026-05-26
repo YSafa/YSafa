@@ -4,7 +4,7 @@
 
 ---
 
-- 🎓 3rd-year CS student on a at Kadir Has University, Istanbul
+- 🎓 4th-year CS student on a at Kadir Has University, Istanbul
 - 🔭 I'm currently working on **Java desktop apps, Unity games, and digital logic design**
 - 🌱 I'm always looking to grow — whether it's a new framework, algorithm, or design pattern
 - 💬 Feel free to reach out if you want to collaborate or have any ideas
