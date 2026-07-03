@@ -5,7 +5,8 @@
 ---
 
 - 🎓 4th-year CS student on a at Kadir Has University, Istanbul
-- 🔭 I'm currently working on **Java desktop apps, Unity games, and digital logic design**
+- 💼 Currently working as an **Engineering Intern at Adatech**
+- 🔭 I'm focusing on **Computer Architecture, Digital Logic Design, Low-Level Systems, C/C++ and Java Development**
 - 🌱 I'm always looking to grow — whether it's a new framework, algorithm, or design pattern
 - 💬 Feel free to reach out if you want to collaborate or have any ideas
 - 📫 How to reach me: **ysafayildirim@gmail.com**
