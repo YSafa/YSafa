@@ -23,10 +23,10 @@
 
 ### 🚀 Projects
 
-**[Celestial Grid](https://github.com/YSafa/Binario)** — an endless logic puzzle game for Android, built with Flutter and Firebase. Every level can be solved without guessing, hints explain the next step, and a daily puzzle has a leaderboard.
+**[Celestial Grid](https://github.com/YSafa/celestial-grid)** — an endless logic puzzle game for Android, built with Flutter and Firebase. Every level can be solved without guessing, hints explain the next step, and a daily puzzle has a leaderboard.
 
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.ysafa.binario)
-[![Source code](https://img.shields.io/badge/Source_code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YSafa/Binario)
+[![Source code](https://img.shields.io/badge/Source_code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YSafa/celestial-grid)
 
 ---
 
